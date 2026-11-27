@@ -1,0 +1,32 @@
+[package]
+name = "tstore"
+version = "0.1.0"
+edition = "2021"
+description = "Thunderstore from the command line and over MCP: pack, publish, verify, wiki."
+license = "MIT"
+
+[[bin]]
+name = "tstore"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+base64 = "0.22"
+clap = { version = "4.5", features = ["derive"] }
+dirs = "5"
+image = { version = "0.25", default-features = false, features = ["png"] }
+md-5 = "0.10"
+regex = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+toml = "0.8"
+tungstenite = "0.24"
+ureq = { version = "2.10", features = ["json"] }
+zip = { version = "2", default-features = false, features = ["deflate"] }
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.release]
+strip = true
