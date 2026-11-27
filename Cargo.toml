@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2021"
 description = "Thunderstore from the command line and over MCP: pack, publish, verify, wiki."
 license = "MIT"
+repository = "https://github.com/largoz/tstore"
 
 [[bin]]
 name = "tstore"
